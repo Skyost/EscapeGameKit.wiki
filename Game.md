@@ -1,6 +1,6 @@
 ## How to use ?
 
-Create a new `EscapeGame` instance passing your [rooms](https://github.com/Skyost/EscapeGameKit/wiki/Rooms) and your [inventory](https://github.com/Skyost/EscapeGameKit/wiki/Inventory). You can also set a countdown.
+Create a new `EscapeGame` instance and pass your [rooms](https://github.com/Skyost/EscapeGameKit/wiki/Rooms) as well as your [inventory](https://github.com/Skyost/EscapeGameKit/wiki/Inventory). You can also set a countdown.
 It's possible to extend the main class for a cleaner code (and if you want more control).
 
 As it doesn't have anything to do with Flutter widgets, you can perfectly create it before the `runApp` method.
