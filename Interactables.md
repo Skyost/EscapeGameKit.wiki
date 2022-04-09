@@ -4,9 +4,9 @@ Create a new `Interactable`. You can pass custom actions in `onTap` and `onHover
 
 Feel free to extend the `Interactable` class if you want more control over the default behavior. You have some examples already built in the library :
 
-* [Door](https://github.com/Skyost/EscapeGameKit/blob/master/lib/src/game/room/interactables/door.dart) which allow you to go to another room.
-* [Pickable object](https://github.com/Skyost/EscapeGameKit/blob/master/lib/src/game/room/interactables/pickable_object.dart) which allow you to add an item to the [inventory](https://github.com/Skyost/EscapeGameKit/wiki/Inventory).
-* [Clue](https://github.com/Skyost/EscapeGameKit/blob/master/lib/src/game/room/interactables/clue.dart) which allow to display a clue to the player when found.
+* `Door` which allow you to go to another room.
+* `PickableObject` which allow you to add an item to the [inventory](https://github.com/Skyost/EscapeGameKit/wiki/Inventory).
+* `Clue` which allow to display a clue to the player when found.
 
 ## How to render ?
 
