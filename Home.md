@@ -22,7 +22,7 @@ Those things are implemented in pure Dart, without any Flutter widget. It is the
 
 You'll find an example in the [`example`](https://github.com/Skyost/EscapeGameKit/tree/master/example)
 directory. It's a little escape game called _ERROR 1980_ that I've created for my students. I've translated
-it into english, so that you can try it [here](https://skyost.github.io/EscapeGameKit/game.html).
+it into English, so that you can try it [here](https://skyost.github.io/EscapeGameKit/game.html).
 
 | Name         | Example                                                                                                                             |
 |--------------|-------------------------------------------------------------------------------------------------------------------------------------|
