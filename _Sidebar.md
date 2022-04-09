@@ -1,6 +1,4 @@
-[**🏠 Home**](https://github.com/Skyost/EscapeGameKit/wiki)
-
----
+[**🏠 Home**](https://github.com/Skyost/EscapeGameKit/wiki)    
 [**🎮 Game**](https://github.com/Skyost/EscapeGameKit/wiki/Game)    
 [**🖼 Rooms**](https://github.com/Skyost/EscapeGameKit/wiki/Rooms)    
 [**🖱 Interactables**](https://github.com/Skyost/EscapeGameKit/wiki/Interactables)    
