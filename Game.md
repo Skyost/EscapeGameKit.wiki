@@ -16,8 +16,8 @@ Use the `EscapeGameWidget` widget and pass your `EscapeGame` instance. You have 
 ```dart
 EscapeGame escapeGame = EscapeGame(
   rooms: [
-    MyFirstRoom(),
-    MySecondRoom(),
+    myFirstRoom,
+    mySecondRoom,
     // ...
   ],
 );
