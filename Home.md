@@ -1,2 +1,1 @@
-# Home
-
+Hi and welcome to the EscapeGameKit wiki !
