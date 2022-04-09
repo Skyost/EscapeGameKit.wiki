@@ -9,7 +9,7 @@ The library is mainly articulated around five concepts : [Game](https://github.c
 | Game         | `EscapeGame`   | The main class of the plugin. It controls the displayed room and a lot of other things (inventory, countdown, currently displayed dialog, ...). |
 | Room         | `Room`         | Rooms are intended for display, and usually contain some interactables. |
 | Interactable | `Interactable` | An interactable is something the player can interact with. Visible or not. Locked or not. |
-| Padlock      | `Padlock`      | Allow to block actions when locked. The user can unlock them by entering the correct code. |
+| Padlock      | `Padlock`      | Padlocks allow to block actions when locked. The user can unlock them by entering the correct code. |
 | Inventory    | `Inventory`    | Contains the objects found by the player during the game. |
 
 <p align="center">
