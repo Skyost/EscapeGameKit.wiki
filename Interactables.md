@@ -12,4 +12,4 @@ Feel free to extend the `Interactable` class if you want more control over the d
 
 Like for rooms, you can change an interactable render settings (asset, width, height, animation, ...) by passing a custom `InteractableRenderSettings` object. By default, the interactable image should be located in the `assets/interactables/id.png` folder (where `id` is your interactable identifier). Therefore, don't forget to add the directory `assets/interactables/` in your `pubspec.yaml` (see [example](https://github.com/Skyost/EscapeGameKit/blob/master/example/pubspec.yaml#L33)).
 
-Interactables are rendered by default using the `InteractableWidget` widget. You can change this behavior by passing a custom `interactableWidgetBuilder` to your `RoomWidget` (see [Room > How to render](https://github.com/Skyost/EscapeGameKit/wiki/Rooms#how-to-render-)).
+Interactables are rendered by default using the `InteractableWidget` widget. You can change this behavior by passing a custom `interactableWidgetBuilder` to your `RoomWidget` (see [Room > How to render ?](https://github.com/Skyost/EscapeGameKit/wiki/Rooms#how-to-render-)).
