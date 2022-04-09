@@ -4,13 +4,13 @@ Welcome to the **EscapeGameKit** wiki ! You will find here how this library work
 
 The library is mainly articulated around five concepts : [Game](https://github.com/Skyost/EscapeGameKit/wiki/Game), [Rooms](https://github.com/Skyost/EscapeGameKit/wiki/Rooms), [Interactables](https://github.com/Skyost/EscapeGameKit/wiki/Interactables), [Inventory](https://github.com/Skyost/EscapeGameKit/wiki/Inventory) and [Padlocks](https://github.com/Skyost/EscapeGameKit/wiki/Padlocks).
 
-| Name         | Class          | Description                                                                                                                                     |
-|--------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Name         | Class          | Description |
+|--------------|----------------|-------------|
 | Game         | `EscapeGame`   | The main class of the plugin. It controls the displayed room and a lot of other things (inventory, countdown, currently displayed dialog, ...). |
-| Room         | `Room`         | Rooms are intended for display, and usually contain some interactables.                                                                         |
-| Interactable | `Interactable` | An interactable is something the player can interact with. Visible or not. Locked or not.                                                       |
-| Inventory    | `Inventory`    | Contains some objects picked up by the player.                                                                                                  |
-| Padlock      | `Padlock`      | Allow to block actions when locked. The user can unlock them by entering the correct code.                                                      |
+| Room         | `Room`         | Rooms are intended for display, and usually contain some interactables. |
+| Interactable | `Interactable` | An interactable is something the player can interact with. Visible or not. Locked or not. |
+| Padlock      | `Padlock`      | Allow to block actions when locked. The user can unlock them by entering the correct code. |
+| Inventory    | `Inventory`    | Contains the objects found by the player during the game. |
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/3882599/162576122-a4a82806-b805-47c8-8068-4ad96e1bcb95.svg">
