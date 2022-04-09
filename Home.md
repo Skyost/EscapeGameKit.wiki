@@ -12,6 +12,8 @@ The library is mainly articulated around five concepts : [Game](https://github.c
 | Inventory    | `Inventory`    | Contains some objects picked up by the player.                                                                                                  |
 | Padlock      | `Padlock`      | Allow to block actions when locked. The user can unlock them by entering the correct code.                                                      |
 
+Those things are implemented in pure Dart, without any Flutter widget. It is then rendered using the Flutter material library (see [`EscapeGameWidget`](https://github.com/Skyost/EscapeGameKit/blob/master/lib/src/widgets/game.dart) for example).
+
 ## Example
 
 You'll find an example in the [`example`](https://github.com/Skyost/EscapeGameKit/tree/master/example)
