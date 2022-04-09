@@ -10,3 +10,15 @@ Call `EscapeGame.start()` to start the game and `EscapeGame.stop()` to finish it
 ## How to render ?
 
 Use the `EscapeGameWidget` widget and pass your `EscapeGame` instance. You have a lot of customization options, feel free to explore them !
+
+## Example
+
+```dart
+EscapeGame escapeGame = EscapeGame(
+  rooms: [
+    MyFirstRoom(),
+    MySecondRoom(),
+    // ...
+  ],
+);
+```
