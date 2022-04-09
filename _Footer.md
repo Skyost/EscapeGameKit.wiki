@@ -1,3 +1,5 @@
+# About
+
 **EscapeGameKit** has been created by [Skyost](https://skyost.eu).
 
 * [Github](https://github.com/Skyost/EscapeGameKit)
