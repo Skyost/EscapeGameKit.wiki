@@ -1,0 +1,1 @@
+ Explain here how to use `Inventory`.
